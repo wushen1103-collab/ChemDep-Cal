@@ -16,3 +16,4 @@ data/pr_eighth_modern_selector_controls_20261005/
 data/pr_natural_fixed_fusion_20261007/
 *.log
 research-log.md
+/reproducibility/replay/

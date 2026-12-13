@@ -8,6 +8,10 @@ matched comparison.
 
 ## Contents
 
+- [Reproducibility guide](reproducibility/README.md): pinned diagnostic
+  dependencies, dataset sources, [figure data](reproducibility/figure_data),
+  and scripts and results for residual correlations (Table S34) and
+  scaffold standardization.
 - `src/chemdeprc/`: selection and diversity-control primitives. The module
   name is retained for compatibility with the original experiment scripts.
 - `scripts/`: the complete small Python experiment-script set for panel
